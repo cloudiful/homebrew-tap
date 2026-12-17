@@ -7,19 +7,17 @@ class PromptFerry < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.47.1/prompt-ferry-v1.47.1-aarch64-apple-darwin"
-      sha256 "43cf67bb694e7b97dda235ba97fc0f1e73a63fe95f5d2a6f9aa742ff4a1617fc"
+      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.47.3/prompt-ferry-v1.47.3-macos-arm64"
+      sha256 "5decebd5b7a25c9abb35274fa130c8856bf81557e0b40c1786d59c9e75e1c285"
     end
   end
 
   on_linux do
-    on_arm do
-      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.47.1/prompt-ferry-v1.47.1-aarch64-unknown-linux-gnu"
-      sha256 "118e81e4c25977c3319a7cd7f8dce93800666f468d83d07d5700a2defcdcb6ba"
-    end
+    depends_on arch: :x86_64
+
     on_intel do
-      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.47.1/prompt-ferry-v1.47.1-x86_64-unknown-linux-gnu"
-      sha256 "d7181ec71dc9dd9de9fed43c308a1c984d611a446aeda2828876cfd061d242cd"
+      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.47.3/prompt-ferry-v1.47.3-linux-amd64"
+      sha256 "4f04a250a6a95e9a8a5c9f7be41f0b3d2947465ed78155ddf0fa3d213405c869"
     end
   end
 
