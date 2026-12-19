@@ -17,11 +17,6 @@ class Fj < Formula
       url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.6/forgejo-cli-x86_64-linux.tar.gz"
       sha256 "bf33f476596b1c60ff0550aa5422d31df3af34746e5773e3546b9f96f780936a"
     end
-
-    on_arm do
-      url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.6/forgejo-cli-aarch64-linux.tar.gz"
-      sha256 "f36364d14182e8042e6bd907c684dbeebecfce8cfdd9dfed6481417f111f1795"
-    end
   end
 
   conflicts_with "forgejo-cli", because: "both install the fj executable"
