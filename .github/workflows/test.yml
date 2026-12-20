@@ -23,8 +23,10 @@ jobs:
             os: macos-latest
           - formula: fj
             os: ubuntu-24.04
-          - formula: fj
-            os: ubuntu-24.04-arm
+          - formula: prompt-ferry
+            os: ubuntu-24.04
+          - formula: prompt-ferry
+            os: macos-latest
     runs-on: ${{ matrix.os }}
     env:
       FORMULA: ${{ matrix.formula }}

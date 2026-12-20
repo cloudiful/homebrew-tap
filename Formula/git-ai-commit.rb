@@ -11,10 +11,6 @@ class GitAiCommit < Formula
   end
 
   on_linux do
-    on_arm do
-      url "https://github.com/cloudiful/git-ai-commit/releases/download/v0.1.18/git-ai-commit-linux-arm64"
-      sha256 "ac78acd6eee8f971aae5a2fa92652fdaaf271c18243eebe309e364af9b52fc7c"
-    end
     on_intel do
       url "https://github.com/cloudiful/git-ai-commit/releases/download/v0.1.18/git-ai-commit-linux-amd64"
       sha256 "a17608b758e7f561adc3303d4b8e611d66c4e5e1e77febf5d213311b5dab943d"
