@@ -5,15 +5,15 @@ class Phasegent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cloudiful/phasegent/releases/download/v2.33.0/phasegent-v2.33.0-aarch64-apple-darwin"
-      sha256 "e3b8352ab901fe49c926630f1eb4a33a018f7b3af353f70b43f87e2ae51233a3"
+      url "https://github.com/cloudiful/phasegent/releases/download/v2.35.2/phasegent-v2.35.2-aarch64-apple-darwin.tar.zst"
+      sha256 "aefef5bd46aa22da5e6684d8fd645256c81cff52660d2b9b2337e71a28ce19f5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cloudiful/phasegent/releases/download/v2.33.0/phasegent-v2.33.0-x86_64-unknown-linux-musl"
-      sha256 "1fc82f3ed4341abb2764b54a0342ce3b8e4f9e460f20816204bb398d5490ea09"
+      url "https://github.com/cloudiful/phasegent/releases/download/v2.35.2/phasegent-v2.35.2-x86_64-unknown-linux-musl.tar.zst"
+      sha256 "926e21f17f896a6998c1b67743e9f5f63368fbcc35b758e55550ea6f077eae4d"
     end
   end
 
@@ -23,7 +23,7 @@ class Phasegent < Formula
   end
 
   def install
-    bin.install Dir["phasegent-*"].first => "phasegent"
+    bin.install "phasegent"
   end
 
   test do
