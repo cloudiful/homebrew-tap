@@ -7,8 +7,8 @@ class PromptFerry < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.48.0/prompt-ferry-v1.48.0-macos-arm64"
-      sha256 "5e89fdaaf7d15a5121b81c3a066c8895e69a0d57f14f4bb02ed53e52f8080d36"
+      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.49.0/prompt-ferry-v1.49.0-macos-arm64.tar.zst"
+      sha256 "95a1cc051e5703f2d15422ecd8f23a269e4867f4b1c4cee123966b6e723eac6e"
     end
   end
 
@@ -16,8 +16,8 @@ class PromptFerry < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.48.0/prompt-ferry-v1.48.0-linux-amd64"
-      sha256 "1e94aba8d85bc65c99461d8aaca1e43bc7f76bacb08e977bf19592592ef277d1"
+      url "https://github.com/cloudiful/prompt-ferry/releases/download/v1.49.0/prompt-ferry-v1.49.0-linux-amd64.tar.zst"
+      sha256 "ee503eb0418ed9021b57bb1132c692dc5f9c2a820b1998a114fe261ebff77b9f"
     end
   end
 
@@ -35,7 +35,7 @@ class PromptFerry < Formula
   end
 
   def install
-    bin.install Dir["prompt-ferry-*"].first => "prompt-ferry"
+    bin.install "prompt-ferry"
   end
 
   test do
