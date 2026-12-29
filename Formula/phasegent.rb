@@ -5,15 +5,15 @@ class Phasegent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cloudiful/phasegent/releases/download/v2.35.2/phasegent-v2.35.2-aarch64-apple-darwin.tar.zst"
-      sha256 "aefef5bd46aa22da5e6684d8fd645256c81cff52660d2b9b2337e71a28ce19f5"
+      url "https://github.com/cloudiful/phasegent/releases/download/v2.36.0/phasegent-v2.36.0-aarch64-apple-darwin.tar.zst"
+      sha256 "50276167c3dc9e667aca7672ad1a7c1615bdb1ae5fda0ff942876c299bf22baf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cloudiful/phasegent/releases/download/v2.35.2/phasegent-v2.35.2-x86_64-unknown-linux-musl.tar.zst"
-      sha256 "926e21f17f896a6998c1b67743e9f5f63368fbcc35b758e55550ea6f077eae4d"
+      url "https://github.com/cloudiful/phasegent/releases/download/v2.36.0/phasegent-v2.36.0-x86_64-unknown-linux-musl.tar.zst"
+      sha256 "48753668cceff88cd1ce2a3c4a0fe42ef71f56cc284ff0c6c0d09f69bc99e0c0"
     end
   end
 
