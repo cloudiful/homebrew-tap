@@ -1,21 +1,21 @@
 class Fj < Formula
   desc "Command-line interface for Forgejo (cloudiful fork)"
   homepage "https://github.com/cloudiful/forgejo-cli"
-  version "0.7.0-cloudiful.6"
+  version "0.7.0-cloudiful.7"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.6/forgejo-cli-aarch64-macos.tar.gz"
-    sha256 "0eebae9d0126c8c17e8d18b111bb55d03d7d567d2b900a4ef065347556d8ba1a"
+    url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.7/forgejo-cli-aarch64-macos.tar.gz"
+    sha256 "844889eacaaf1492475cc842de9792a9d73283fd162ffce77e1236977766ed6b"
     depends_on "openssl@3"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.6/forgejo-cli-x86_64-linux.tar.gz"
-      sha256 "bf33f476596b1c60ff0550aa5422d31df3af34746e5773e3546b9f96f780936a"
+      url "https://github.com/cloudiful/forgejo-cli/releases/download/v0.7.0-cloudiful.7/forgejo-cli-x86_64-linux.tar.gz"
+      sha256 "176e897e05ab3f96bc774a0fa299fdaccd02bd19574ba114c6021e4408d56c41"
     end
   end
 
